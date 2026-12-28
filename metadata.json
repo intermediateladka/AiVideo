@@ -1,0 +1,6 @@
+{
+  "name": "Chintu Cartoon Video Studio",
+  "description": "Audit your attached cartoon video scripts, animate 9:16 Hindi cartoon shorts in the browser, export WebM videos and SRT subtitles, and download a clean cross-platform Python and FFmpeg setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
